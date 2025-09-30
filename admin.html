@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body data-theme="dark">
+
+    <header class="header">
+        <a href="#" class="nav-logo" style="color: #0ea5e9">ADMIN PANEL</a>
+        <a href="index.html" class="header-nav-link">
+            <i class="fas fa-sign-out-alt"></i> Logout
+        </a>
+    </header>
+
+    <main class="main-content">
+        <section id="user-data" class="user-data-section">
+            <div class="section-card">
+                <div class="section-container text-center">
+                    <h2 class="section-title">User Data Submissions</h2>
+                    <p style="margin-bottom: 2rem;">This table displays data from users who accessed the personal information page.</p>
+                    <div style="overflow-x: auto;">
+                        <table style="width: 100%; border-collapse: collapse; text-align: left;">
+                            <thead>
+                                <tr style="border-bottom: 1px solid var(--highlight-color);">
+                                    <th style="padding: 0.75rem;">First Name</th>
+                                    <th style="padding: 0.75rem;">Last Name</th>
+                                    <th style="padding: 0.75rem;">Email</th>
+                                    <th style="padding: 0.75rem;">Number</th>
+                                    <th style="padding: 0.75rem;">Profession</th>
+                                </tr>
+                            </thead>
+                            <tbody id="user-data-body">
+                                </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="admin.js"></script>
+</body>
+</html>
